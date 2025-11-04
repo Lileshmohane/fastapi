@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Lilesh Mohane",
+      "email": "lilesh@example.com",
+      "role": "Full Stack Developer",
+      "skills": ["Python", "FastAPI", "React", "Spring Boot"]
+    },
+    {
+      "id": 2,
+      "name": "Rahul Sharma",
+      "email": "rahul@example.com",
+      "role": "Data Analyst",
+      "skills": ["SQL", "Power BI", "Python"]
+    },
+    {
+      "id": 3,
+      "name": "Sneha Patel",
+      "email": "sneha@example.com",
+      "role": "Frontend Developer",
+      "skills": ["HTML", "CSS", "JavaScript", "React"]
+    }
+  ],
+  "total_users": 3
+}
